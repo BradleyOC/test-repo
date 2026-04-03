@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "staircase-ai": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://mcp.staircase.ai/sse"]
+    }
+  }
+}
