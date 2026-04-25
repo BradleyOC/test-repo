@@ -1,0 +1,19 @@
+{
+  "name": "salesforce-export",
+  "version": "1.0.0",
+  "description": "Export Salesforce data (Accounts, Contacts, Opportunities, Activities) to CSV",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "export:accounts": "node index.js --objects accounts",
+    "export:contacts": "node index.js --objects contacts",
+    "export:opportunities": "node index.js --objects opportunities",
+    "export:activities": "node index.js --objects activities",
+    "export:all": "node index.js --objects all"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "jsforce": "^1.11.1",
+    "papaparse": "^5.4.1"
+  }
+}
